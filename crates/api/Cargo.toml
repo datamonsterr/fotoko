@@ -61,7 +61,7 @@ reqwest = { version = "=0.13.5", default-features = false, features = ["json", "
 rumqttc = { version = "=0.25.1", default-features = false, optional = true }
 serde.workspace = true
 serde_json.workspace = true
-sha2 = "=0.11.1"
+sha2 = "=0.11.3"
 thiserror.workspace = true
 tokio.workspace = true
 tracing.workspace = true
